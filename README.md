@@ -31,30 +31,3 @@ os textos do próprio sistema (menus, janelas, terminal) estão em [`src/data.os
 O site abre em português nos browsers em português e em inglês nos restantes; `?lang=pt` ou `?lang=en` força um idioma.
 `?open=projects` (ou outra app) abre essa app logo ao entrar.
 As fontes estão incluídas no projeto (Geist, Geist Mono e Instrument Serif, via Fontsource), por isso não há pedidos ao Google Fonts.
-
-## Desenvolver
-
-```bash
-npm install
-npm run dev       # http://localhost:5173
-npm run build     # versão final em dist/
-npm run preview   # serve a versão final localmente
-```
-
-## Publicar (GitHub Pages)
-
-O site é compilado e publicado automaticamente a cada push para o `main`
-([.github/workflows/deploy.yml](.github/workflows/deploy.yml)) e fica em <https://nogueira-12.github.io/Portfolio/>.
-
-Configuração (uma vez só): no GitHub, **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-As GitHub Actions têm de estar ativas na conta.
-
-## Publicar (Vercel, alternativa)
-
-1. Abre <https://vercel.com/new> e importa o repositório `Nogueira-12/Portfolio`.
-2. A Vercel deteta o Vite sozinha (as definições também estão no `vercel.json`). Carrega em **Deploy**.
-3. No projeto, ativa **Analytics** e **Speed Insights** (separadores no painel).
-4. Opcional: adiciona um domínio próprio em **Settings → Domains**.
-
-Se o site mudar de domínio, adiciona o novo domínio na consola do reCAPTCHA (e nas origens permitidas do EmailJS,
-se estiverem restritas); caso contrário, o formulário de contacto fica bloqueado.
